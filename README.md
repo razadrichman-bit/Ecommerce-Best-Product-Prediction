@@ -163,3 +163,10 @@ The slides follow the notebook step by step and show the cell numbers for each p
 ## Reproducibility
 `random_state = 42` is used for the split, cross-validation, tuning, permutation
 importance and all models. Results may differ slightly with other library versions.
+
+## Dataset
+Olist Brazilian E-Commerce (Kaggle): https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Full dataset (Google Drive): https://drive.google.com/file/d/1fs41rAlHwWmpyhlwzeEkCV0woGl8atuX/view?usp=drive_link
+
+## Video
+https://drive.google.com/file/d/19YB8JLoeFiOSPShMSB9Ok31czeqMLZq5/view?usp=drive_link
